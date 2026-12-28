@@ -1,0 +1,4 @@
+/onixprobe
+/dist/
+*.log
+report.json
